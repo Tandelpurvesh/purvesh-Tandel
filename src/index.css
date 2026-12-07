@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F0F1F4;
+    color: #0D0F14;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F0F1F4;
+    color: #0D0F14;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+.clip-coach-notch {
+  clip-path: url(#coach-notch-clip);
+}
+
+.clip-facility-notch {
+  clip-path: url(#facility-notch-clip);
+}
+
+.clip-trust-notch {
+  clip-path: url(#trust-notch-clip);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

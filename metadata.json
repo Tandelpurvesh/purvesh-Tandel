@@ -1,0 +1,6 @@
+{
+  "name": "The Aim Fitness",
+  "description": "The Aim Fitness (थे एम फिटनेस) — Strength training, personal coaching, free diet plans, and online session booking in Gokul Township, Virar West, Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
